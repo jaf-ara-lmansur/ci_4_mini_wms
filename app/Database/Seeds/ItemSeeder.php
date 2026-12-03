@@ -11,7 +11,7 @@ class ItemSeeder extends Seeder
         $now = date('Y-m-d H:i:s');
         $data = [
             [ 
-                'sku' => 'SKU_M001',
+                'sku' => 'SXM001',
                 'item_name' => 'Alumunium sheet 1.5mm',
                 'category' => 'Raw Material',
                 'min_stock' => 20,
@@ -20,7 +20,7 @@ class ItemSeeder extends Seeder
                 'updated_at' => $now
             ],
             [ 
-                'sku' => 'SKU_M002',
+                'sku' => 'SXM002',
                 'item_name' => 'Copper Coil tube 3/4 inch',
                 'category' => 'Raw Material',
                 'min_stock' => 10,
@@ -29,7 +29,7 @@ class ItemSeeder extends Seeder
                 'updated_at' => $now
             ],
             [ 
-                'sku' => 'SKU_M003',
+                'sku' => 'SXM003',
                 'item_name' => 'Axial Fan 230V 50Hz',
                 'category' => 'Raw Material',
                 'min_stock' => 16,
@@ -38,7 +38,7 @@ class ItemSeeder extends Seeder
                 'updated_at' => $now
             ],
             [ 
-                'sku' => 'SKU_M004',
+                'sku' => 'SXM004',
                 'item_name' => 'Propeller Fan 230V 50Hz',
                 'category' => 'Raw Material',
                 'min_stock' => 16,

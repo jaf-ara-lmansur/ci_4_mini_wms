@@ -5,9 +5,84 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?=esc($title??'Inbound Logs') ?></title>
 </head>
-<body>
-    <h1><?=esc($title??'Inbound Logs') ?></h1>
+<style>
+    /* table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+    th, td {
+        padding: 8px;
+        text-align: left;
+    }
+    th {
+        background-color: #f2f2f2;
+    } */
 
+         body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1cd019;
+        }
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            margin: 5px 5px 5px 0;
+            font-size: 14px;
+            text-decoration: none;
+            color: #fff;
+            background-color: #007bff;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background-color: #86bd10;
+        }
+        .btn-secondary {
+            background-color: #410883;
+        }
+        .btn-danger {
+            background-color: #d91515;
+        }
+        .row-low {
+            background-color: #a2101c;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th{
+            padding: 10px 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+            white-space: nowrap;
+        } 
+        td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+<body>
+    <div class="container">
+        <div class="topbar">
+    <h1><?=esc($title??'Inbound Logs') ?></h1>
+        </div>
     <?php if (session()->getFlashdata('success')): ?>
         <div style="color: green;"><?=esc(session()->getFlashdata('success')) ?></div>
     <?php endif; ?>
@@ -22,18 +97,18 @@
         </div>
     <?php endif; ?>
 
-   <div> <a href="<?=site_url('/inbound/create') ?>">Catat Inbound</a>
-    <a href="<?=site_url('items') ?>">Manage Barang</a>
+   <div> <a href="<?=site_url('/inbound/create') ?>" class="btn btn-primary">Catat Inbound</a>
+    <a href="<?=site_url('items') ?>" class="btn btn-secondary">Manage Barang</a>
     </div>
 
-    <table border="1">
+    <table class="table">
         <thead>
             <tr>
                 <th>ID</th>
                 <th>Item ID</th>
                 <th>SKU</th>
                 <th>Item Name</th>
-                <th>Quantity</th>
+                <th>Qty</th>
                 <th>QA Status</th>
                 <th>Notes</th>
                 <th>Date</th>
