@@ -141,9 +141,14 @@
     <?php endif; ?>
 
    <div> <a href="<?=site_url('/inbound/create') ?>" class="btn btn-primary">Catat Inbound</a>
-    <a href="<?=site_url('items') ?>" class="btn btn-secondary">Manage Barang</a>
-    </div>
 
+   <?php if (session()->get('role') !== 'checker' ): ?>
+    <a href="<?=site_url('items') ?>" class="btn btn-secondary">Manage Barang</a>
+    <?php else: ?>
+        <button class="btn btn-secondary" disabled style="opacity: 0.6; cursor: not-allowed;">Manage Barang</button>
+    <?php endif; ?>
+
+    </div>
 
     <table class="table">
         <thead>
