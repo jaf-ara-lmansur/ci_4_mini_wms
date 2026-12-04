@@ -31,7 +31,7 @@ class UserSeeder extends Seeder
 
             $this->db->table('users')->insert([
                 'username' => 'checker',
-                'password_hash' => password_hash('checkerxnxx', PASSWORD_DEFAULT),
+                'password_hash' => password_hash('checkerjavhihi', PASSWORD_DEFAULT),
                 'role' => 'checker',
                 'is_active' => 1,
                 'created_at' => $now,
@@ -41,7 +41,7 @@ class UserSeeder extends Seeder
 
             $this->db->table('users')->insert([
                 'username' => 'spv',
-                'password_hash' => password_hash('spvxnxx', PASSWORD_DEFAULT),
+                'password_hash' => password_hash('spvjavhihi', PASSWORD_DEFAULT),
                 'role' => 'spv',
                 'is_active' => 1,
                 'created_at' => $now,
