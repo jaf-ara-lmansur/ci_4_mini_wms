@@ -38,3 +38,6 @@ $routes->group('inbound',
 $routes->get('login', 'Auth::index');
 $routes->post('login', 'Auth::login');
 $routes->post('logout', 'Auth::logout');
+
+// Dashboard: semua role yang sudah login
+$routes->get('dashboard', 'DasboardController::index', ['filter' => 'auth']);
