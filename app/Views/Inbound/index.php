@@ -77,9 +77,52 @@
             text-align: left;
             border-bottom: 1px solid #ddd;
         }
+        footer {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #aba7a7;
+            text-align: center;
+        }
+        .user-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .user-info span {
+            font-weight: bold;
+        }
+        .btn-logout {
+            padding: 5px 10px;
+            font-size: 12px;
+            text-decoration: none;
+            color: #fff;
+            background-color: #d91515;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-logout:hover {
+            background-color: #a2101c;
+        }
     </style>
 <body>
+    
     <div class="container">
+        <div class="user-info">
+                <span>
+                    <?= esc(session()->get('username')) ?>
+                    (<?= esc(session()->get('role')) ?>)
+                </span>
+
+                <form action="<?= site_url('logout') ?>" method="post">
+                    <?= csrf_field() ?>
+                    <button type="submit" class="btn-logout mb-3">
+                        Logout
+                    </button>
+                </form>
+         </div>
+
         <div class="topbar">
     <h1><?=esc($title??'Inbound Logs') ?></h1>
         </div>
@@ -100,6 +143,7 @@
    <div> <a href="<?=site_url('/inbound/create') ?>" class="btn btn-primary">Catat Inbound</a>
     <a href="<?=site_url('items') ?>" class="btn btn-secondary">Manage Barang</a>
     </div>
+
 
     <table class="table">
         <thead>
@@ -134,7 +178,8 @@
                 </tr>
             <?php endif; ?>
         </tbody>
-    
+</div>
 </body>
+
 </html>
                

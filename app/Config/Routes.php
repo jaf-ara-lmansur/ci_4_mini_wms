@@ -20,3 +20,8 @@ $routes->group('inbound',static function($routes){
         $routes->get('create','InboundController::create');
         $routes->post('reject/(:num)','InboundController::reject/$1');
 });
+
+// Authentication
+$routes->get('login', 'Auth::index');
+$routes->post('login', 'Auth::login');
+$routes->post('logout', 'Auth::logout');
