@@ -237,12 +237,6 @@
 
         </select>
 
-        <!-- <input
-            type="hidden"
-            id="qa_status"
-            name="qa_status"
-            value="<?= esc(old('qa_status', '')) ?>"
-            required> -->
         </div>
 
         <!-- NOTES -->
